@@ -1,0 +1,16 @@
+[package]
+name = "illumos-fb"
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+description = "access to illumos system framebuffer via fbio(4I)"
+keywords = ["framebuffer", "fbio", "illumos"]
+repository = "https://github.com/illumos/fb-rs"
+
+[dependencies]
+anyhow = "1"
+libc = "0.2"
+
+[package.metadata.docs.rs]
+default-target = "x86_64-unknown-illumos"
+targets = []
